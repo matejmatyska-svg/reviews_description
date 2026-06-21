@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniVolt Core 16X - Product Page</title>
+    <style>
+        :root {
+            --primary-color: #00d2ff; /* Cyber Blue */
+            --secondary-color: #008cba;
+            --bg-color: #f4f7f9;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: var(--secondary-color);
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        .product-layout {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .product-visual {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .product-visual img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #eef2f5;
+        }
+
+        .product-info {
+            flex: 2;
+            min-width: 300px;
+            line-height: 1.6;
+        }
+
+        .product-info h2 {
+            color: var(--secondary-color);
+            font-size: 1.6rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .product-info p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: #f9fbff;
+            color: #555;
+            width: 35%;
+            font-weight: 600;
+        }
+
+        .review-section {
+            margin-top: 20px;
+        }
+
+        .review-card {
+            background: #f9fbff;
+            border-left: 4px solid var(--primary-color);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .review-card strong {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--secondary-color);
+        }
+
+        .review-card p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .price-container {
+            text-align: center;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+
+        .buy-btn {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            box-shadow: 0 4px 6px rgba(0, 210, 255, 0.3);
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .buy-btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        .buy-btn:active {
+            transform: scale(0.98);
+        }
+
+        #confirmation-msg {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 500;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>OmniVolt Core 16X</h1>
+        </div>
+
+        <div class="product-layout">
+            <div class="product-visual">
+                <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=800&q=80" alt="OmniVolt Core 16X Titanium Grey">
+                
+                <div class="price-container">
+                    <div class="price">€949.00</div>
+                    <button class="buy-btn" onclick="purchaseProduct()">Buy Now</button>
+                    <div id="confirmation-msg">
+                        ✅ Success! The OmniVolt Core 16X configuration has been added to your cart. Proceeding to secure checkout...
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h2>OmniVolt Core 16X: Elegant, Professional, Perfect</h2>
+                <p>The OmniVolt Core 16X raises your expectations from a laptop and harmoniously combines advanced technologies with a clean, minimalist design. It features the uncompromising power of the 8-core AMD Ryzen 7 7735HS processor (max. 4.75 GHz), which, combined with massive 32 GB DDR5 RAM and lightning-fast 1 TB NVMe SSD storage, guarantees exceptional performance for demanding programming, database work and Big Data processing. The elegant chassis in professional Titanium Grey makes this machine the perfect companion for modern study and corporate life.</p>
+                <p>It features a slim body with a monumentally low weight of only 1.38 kg, an efficient and quiet CryoFlow cooling system and up to 12 hours of battery life declared by the manufacturer for work without any restrictions. The 15.6" FHD IPS display powered by the integrated AMD Radeon 680M graphics card ensures accurate and sharp display of your projects. The laptop is also equipped with an ergonomic keyboard with precise response and a generous touchpad, which ensures maximum comfort when writing long scripts and working all day.</p>
+                
+                <h2>Technical specifications</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th style="width: 65%;">Specification</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Processor</th>
+                            <td>AMD Ryzen 7 7735HS (8 cores / 16 threads, max. 4.75 GHz)</td>
+                        </tr>
+                        <tr>
+                            <th>Operating memory</th>
+                            <td>32 GB DDR5</td>
+                        </tr>
+                        <tr>
+                            <th>Storage</th>
+                            <td>1 TB NVMe SSD</td>
+                        </tr>
+                        <tr>
+                            <th>Display</th>
+                            <td>15.6" FHD IPS</td>
+                        </tr>
+                        <tr>
+                            <th>Graphics card</th>
+                            <td>Integrated AMD Radeon 680M</td>
+                        </tr>
+                        <tr>
+                            <th>Cooling</th>
+                            <td>CryoFlow system</td>
+                        </tr>
+                        <tr>
+                            <th>Battery</th>
+                            <td>Manufacturer states 12 hours (55 Wh)</td>
+                        </tr>
+                        <tr>
+                            <th>Color</th>
+                            <td>Titanium Grey</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="review-section">
+                    <h2>User ratings and reviews (4.7 / 5 stars)</h2>
+                    
+                    <div class="review-card">
+                        <strong>Tomáš V. (Student, Software Engineering) | ⭐⭐⭐⭐⭐</strong>
+                        <p>I needed a powerful computer for working with big data and virtual environments. The combination of 32 GB RAM and Ryzen 7 suits me. This computer provides uncompromising performance for this price. There is no lag in any software or games. The titanium gray color looks very elegant.</p>
+                    </div>
+
+                    <div class="review-card">
+                        <strong>Marek_Dev | ⭐⭐⭐⭐</strong>
+                        <p>From my point of view, an excellent coding machine. The cooling system – CryoFlow – exceeded my expectations, as I did not hear any noise from the fans and I did not have the impression that the laptop would burn me under load. However, I am deducting one star because of the battery life. Although the manufacturer claims that its life is equal to 12 hours, in reality I am at zero after about 7 hours of using Python and downloading libraries.</p>
+                    </div>
+
+                    <div class="review-card">
+                        <strong>Lucia_D_Data | ⭐⭐⭐⭐⭐</strong>
+                        <p>I carry it in my backpack every day for lectures and the weight of 1.38 kg is an incredible relief, I basically don't even feel it on my back. I often process huge datasets for school in it and it hasn't let me down once so far and the memory keeps up with it completely. The keyboard has a super response, so it's a joy to type on. If you're looking for something powerful for data and don't want to strain your shoulders while carrying it, this is a clear choice.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function purchaseProduct() {
+            const btn = document.querySelector('.buy-btn');
+            const msg = document.getElementById('confirmation-msg');
+            
+            btn.innerText = "Processing...";
+            btn.style.backgroundColor = "#aaa";
+            btn.disabled = true;
+
+            setTimeout(() => {
+                msg.style.display = "block";
+                btn.innerText = "Added to Cart";
+                btn.style.backgroundColor = "#28a745"; 
+            }, 800);
+        }
+    </script>
+
+</body>
+</html>
